@@ -33,7 +33,7 @@ B.Sc. graduate in Computer Science and Engineering (IST, National University, Dh
 ## Featured Projects
 | Project | Stack | Description |
 |---|---|---|
-| [CCNA Packet Tracer Labs](https://github.com/shahariar223/ccna_packet_tracer_labs) | Cisco Packet Tracer | 18 labs covering switching, OSPF routing, NAT/DHCP/NTP/Syslog, ACLs, AAA, zone-based firewall, and wireless |
+| [CCNA Packet Tracer Labs](https://github.com/shahariar223/ccna_packet_tracer_labs) | Cisco Packet Tracer | Extensive labs covering switching, OSPF routing, NAT/DHCP/NTP/Syslog, ACLs, AAA, zone-based firewall, and wireless |
 | [Ethical Hacking Thesis](https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis) | Kali Linux, Burp Suite, Nmap | Thesis on web application attacks and defenses, OSINT, and scanning. Sensitive details are redacted |
 | [Vehicle Speed Detection](https://github.com/shahariar223/vehicle-speed-plate-detection) | Python, OpenCV, YOLO | Real-time vehicle detection with a custom-trained model, speed-violation flagging, annotated video, and Excel reports |
 | [Halum Shop](https://github.com/shahariar223/halum-shop-ecommerce) | PHP, MySQL | Full-stack e-commerce platform with secure authentication ([live demo](http://halum-shop.infinityfree.me)) |
