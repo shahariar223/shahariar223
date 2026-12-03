@@ -3,8 +3,8 @@
 <p align="center">Dhaka, Bangladesh</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CCNA-Trained-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/CRTA-Certified-C0392B?style=for-the-badge" />
+  <a href="https://github.com/shahariar223/ccna_packet_tracer_labs"><img src="https://img.shields.io/badge/CCNA-Trained-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" /></a>
+  <a href="https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis/blob/main/CRTA.jpg"><img src="https://img.shields.io/badge/CRTA-Certified-C0392B?style=for-the-badge" /></a>
   <img src="https://img.shields.io/badge/B.Sc.-CSE-0A66C2?style=for-the-badge" />
 </p>
 
@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/shahariarsultan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:shahariarsultan321@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/shahariarsultan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&to=shahariarsultan321@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
