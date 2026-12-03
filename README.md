@@ -1,10 +1,15 @@
 <h1 align="center">Md. Shahariar Sultan</h1>
 <p align="center"><b>Network Administration · Cybersecurity · NOC Operations</b></p>
+<p align="center">Dhaka, Bangladesh</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CCNA-Trained-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/CRTA-Certified-C0392B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/B.Sc.-CSE-0A66C2?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-NOC%20%7C%20Network%20Admin%20%7C%20Security-2EA44F?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -14,28 +19,37 @@
 
 ---
 
-### About
-B.Sc. in Computer Science and Engineering from IST (National University), Dhaka. I work across network administration and offensive security, and I'm open to NOC engineer, network administrator, and network security roles.
+## About
+B.Sc. graduate in Computer Science and Engineering (IST, National University, Dhaka). I work across network administration and security: building and troubleshooting enterprise network labs, and testing web applications for vulnerabilities. I am open to NOC engineer, network administrator, and network security roles.
 
-### Focus
-- **Networking:** VLANs, inter-VLAN routing, EtherChannel, OSPF, VLSM (CCNA trained)
-- **Security:** Red teaming, penetration testing, OSINT (CRTA certified)
-- **Development:** Python, PHP/MySQL, OpenCV, YOLO
+## Focus Areas
+| Area | Skills |
+|---|---|
+| **Networking** | VLANs, inter-VLAN routing, EtherChannel (LACP/PAgP), static routing, OSPF and OSPF authentication, NAT, DHCP, NTP, Syslog |
+| **Network Security** | Extended ACLs, secure passwords and SSH, local and server-based AAA (TACACS+), zone-based policy firewall |
+| **Offensive Security** | Red teaming, web application testing (SQLi, XSS, LFI/RFI/RCE), OSINT, Nmap, Burp Suite |
+| **Development** | Python, OpenCV, YOLO, PHP, MySQL, JavaScript, C, C++, Java |
 
-### Featured Projects
-| Project | Stack | Summary |
+## Featured Projects
+| Project | Stack | Description |
 |---|---|---|
-| Vehicle Detection & Speed-Violation System | Python, OpenCV, YOLO | Real-time detection with a custom-trained model, violation flagging, annotated video and Excel reports |
-| E-Commerce Platform | PHP, MySQL | Full-stack application with secure authentication |
-| Networking Labs | Cisco Packet Tracer | VLANs, router-on-a-stick, EtherChannel, OSPF topologies |
+| [CCNA Packet Tracer Labs](https://github.com/shahariar223/ccna_packet_tracer_labs) | Cisco Packet Tracer | 18 labs covering switching, OSPF routing, NAT/DHCP/NTP/Syslog, ACLs, AAA, zone-based firewall, and wireless |
+| [Ethical Hacking Thesis](https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis) | Kali Linux, Burp Suite, Nmap | Thesis on web application attacks and defenses, OSINT, and scanning. Sensitive details are redacted |
+| [Vehicle Speed Detection](https://github.com/shahariar223/vehicle-speed-plate-detection) | Python, OpenCV, YOLO | Real-time vehicle detection with a custom-trained model, speed-violation flagging, annotated video, and Excel reports |
+| [Halum Shop](https://github.com/shahariar223/halum-shop-ecommerce) | PHP, MySQL | Full-stack e-commerce platform with secure authentication ([live demo](http://halum-shop.infinityfree.me)) |
 
-### Toolbox
+## Certifications
+| Certification | Issuer | Date | Credential |
+|---|---|---|---|
+| Certified Red Team Analyst (CRTA) | CyberWarfare Labs | Aug 2025 | [CRTA-68b03b33c297c261b1f99a49](https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis/blob/main/CRTA.jpg) |
+| Cyber Security (Certificate of Achievement) | Arena Web Security | Aug 2025 | [A54W2908S019](https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis/blob/main/Cyber-Security-Ethical-Hacking-Certificate-AWS.jpg) |
+| CCNA Training | Techlight IT Institute | 2026 | [Lab work](https://github.com/shahariar223/ccna_packet_tracer_labs) |
+
+## Toolbox
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,python,php,mysql,git,github,vscode,html,css,js,c,cpp,java" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,python,java,c,cpp,js,php,mysql,html,css,git,github,vscode" />
 </p>
 
-### GitHub Stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=shahariar223&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahariar223&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+## Contact
+- Email: [shahariarsultan321@gmail.com](mailto:shahariarsultan321@gmail.com)
+- LinkedIn: [linkedin.com/in/shahariarsultan](https://linkedin.com/in/shahariarsultan)
