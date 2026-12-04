@@ -50,6 +50,15 @@ B.Sc. graduate in Computer Science and Engineering (IST, National University, Dh
   <img src="https://skillicons.dev/icons?i=linux,kali,python,java,c,cpp,js,php,mysql,html,css,git,github,vscode" />
 </p>
 
-## Contact
-- Email: [shahariarsultan321@gmail.com](mailto:shahariarsultan321@gmail.com)
-- LinkedIn: [linkedin.com/in/shahariarsultan](https://linkedin.com/in/shahariarsultan)
+---
+
+## Let's Connect
+Open to NOC Engineer, Network Administrator, and Network Security opportunities. I'm happy to discuss roles, projects, or lab work.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shahariarsultan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&to=shahariarsultan321@gmail.com&su=Opportunity"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/shahariar223/shahariar223/blob/main/Md-Shahariar-Sultan-CV.pdf"><img src="https://img.shields.io/badge/Download-CV-1F2937?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
+</p>
+
+<p align="center"><sub>Based in Dhaka, Bangladesh · shahariarsultan321@gmail.com</sub></p>
