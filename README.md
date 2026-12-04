@@ -3,7 +3,7 @@
 <p align="center">Dhaka, Bangladesh</p>
 
 <p align="center">
-  <a href="https://github.com/shahariar223/ccna_packet_tracer_labs"><img src="https://img.shields.io/badge/CCNA-Trained-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" /></a>
+  <a href="https://github.com/shahariar223/ccna_packet_tracer_labs/blob/main/CCNA.png"><img src="https://img.shields.io/badge/CCNA-Trained-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" /></a>
   <a href="https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis/blob/main/CRTA.jpg"><img src="https://img.shields.io/badge/CRTA-Certified-C0392B?style=for-the-badge" /></a>
   <img src="https://img.shields.io/badge/B.Sc.-CSE-0A66C2?style=for-the-badge" />
 </p>
@@ -43,7 +43,7 @@ B.Sc. graduate in Computer Science and Engineering (IST, National University, Dh
 |---|---|---|---|
 | Certified Red Team Analyst (CRTA) | CyberWarfare Labs | Aug 2025 | [CRTA-68b03b33c297c261b1f99a49](https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis/blob/main/CRTA.jpg) |
 | Cyber Security (Certificate of Achievement) | Arena Web Security | Aug 2025 | [A54W2908S019](https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis/blob/main/Cyber-Security-Ethical-Hacking-Certificate-AWS.jpg) |
-| CCNA Training | Techlight IT Institute | 2026 | [Lab work](https://github.com/shahariar223/ccna_packet_tracer_labs) |
+| CCNA Training | Techlight IT Institute | 2026 | [Certificate](https://github.com/shahariar223/ccna_packet_tracer_labs/blob/main/CCNA.png) · [Lab work](https://github.com/shahariar223/ccna_packet_tracer_labs) |
 
 ## Toolbox
 <p>
