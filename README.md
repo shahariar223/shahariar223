@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/shahariar223/ccna_packet_tracer_labs/blob/main/CCNA.png"><img src="https://img.shields.io/badge/CCNA-Trained-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA Trained" /></a>
   <a href="https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis/blob/main/CRTA.jpg"><img src="https://img.shields.io/badge/CRTA-Certified-C0392B?style=for-the-badge" alt="CRTA Certified" /></a>
+  <a href="https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis/blob/main/Cyber-Security-Ethical-Hacking-Certificate-AWS.jpg"><img src="https://img.shields.io/badge/Cyber%20Security-AWS%20Certificate-8E44AD?style=for-the-badge" alt="Cyber Security Certificate, Arena Web Security" /></a>
   <img src="https://img.shields.io/badge/B.Sc.-CSE-0A66C2?style=for-the-badge" alt="B.Sc. in CSE" />
 </p>
 
@@ -14,7 +15,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shahariarsultan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:shahariarsultan321@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shahariarsultan321@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -60,7 +61,7 @@ I am open to NOC engineer, network administrator and network security opportunit
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shahariarsultan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:shahariarsultan321@gmail.com?subject=Opportunity"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shahariarsultan321@gmail.com&su=Opportunity"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
   <a href="https://github.com/shahariar223/shahariar223/blob/main/Md-Shahariar-Sultan-CV.pdf"><img src="https://img.shields.io/badge/Download-CV-1F2937?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" /></a>
 </p>
 
