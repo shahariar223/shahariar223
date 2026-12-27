@@ -62,7 +62,6 @@ I am open to NOC engineer, network administrator and network security opportunit
 <p align="center">
   <a href="https://www.linkedin.com/in/shahariarsultan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shahariarsultan321@gmail.com&su=Opportunity"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-  <a href="https://github.com/shahariar223/shahariar223/blob/main/Md-Shahariar-Sultan-CV.pdf"><img src="https://img.shields.io/badge/Download-CV-1F2937?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" /></a>
 </p>
 
 <p align="center"><sub>Based in Dhaka, Bangladesh · shahariarsultan321@gmail.com</sub></p>
