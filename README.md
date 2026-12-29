@@ -27,7 +27,7 @@ I am a Computer Science and Engineering graduate (B.Sc., IST, National Universit
 | Area | Skills |
 |---|---|
 | **Network Fundamentals** | OSI model, IPv4 and IPv6 addressing, subnetting, VLSM, classful and classless addressing |
-| **Routing** | Static routing, RIP, OSPF (multi-area, authentication), EIGRP, route redistribution |
+| **Routing** | Static routing, RIP, RIPng, OSPF (multi-area, authentication, virtual link), EIGRP, route redistribution, IPv6-over-IPv4 tunneling |
 | **Switching and Wireless** | VLANs, inter-VLAN routing, STP, EtherChannel (LACP/PAgP), basic wireless configuration |
 | **IP Services** | NAT/PAT, DHCP, NTP, Syslog |
 | **Network Security** | ACLs, secure passwords and SSH, local and server-based AAA (TACACS+), zone-based policy firewall |
@@ -39,7 +39,7 @@ I am a Computer Science and Engineering graduate (B.Sc., IST, National Universit
 |---|---|---|
 | [CCNA Networking Labs](https://github.com/shahariar223/ccna_packet_tracer_labs) | Cisco Packet Tracer, GNS3 | Labs covering switching, static and OSPF routing, multi-area OSPF with EIGRP redistribution, IP services, network security and wireless |
 | [Ethical Hacking Thesis](https://github.com/shahariar223/Cyber-Security-Ethical-Hacking-Thesis) | Kali Linux, Burp Suite, Nmap | Thesis on web application attacks and defenses, OSINT and scanning, with sensitive details redacted |
-| [Vehicle Speed Detection](https://github.com/shahariar223/vehicle-speed-plate-detection) | Python, OpenCV, YOLO | Real-time vehicle detection with a custom-trained model, speed-violation flagging, annotated video and Excel reports |
+| [Vehicle Speed Detection](https://github.com/shahariar223/vehicle-speed-plate-detection) | Python, OpenCV, YOLO | Video-based vehicle detection with a custom-trained model, speed-violation flagging, annotated video and Excel reports |
 | [Halum Shop](https://github.com/shahariar223/halum-shop-ecommerce) | PHP, MySQL | Full-stack e-commerce platform with secure authentication ([live demo](http://halum-shop.infinityfree.me)) |
 
 ## Certifications and Training
